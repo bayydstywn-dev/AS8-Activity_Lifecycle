@@ -10,10 +10,12 @@
     android:orientation="vertical">
 
     <TextView
-        android:layout_width="wrap_content"
+        android:layout_width="250dp"
         android:layout_height="wrap_content"
-        android:text="Hi World!"
+        android:text="SUCCES!"
         android:layout_gravity="center"
+        android:fontFamily="sans-serif-black"
+        android:textSize="50sp"
         android:gravity="center"
         />
 
@@ -23,7 +25,9 @@
         android:layout_height="wrap_content"
         android:layout_gravity="center"
         android:gravity="center"
-        android:text="OPEN"
-        android:onClick="openActivity"/>
+        android:text="BACK"
+        android:layout_marginTop="10dp"
+        android:onClick="openActivity"
+        android:backgroundTint="@color/black"/>
 
 </LinearLayout>
